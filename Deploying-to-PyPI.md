@@ -1,0 +1,1 @@
+Deploying to PyPI has been automated using Travis. To deploy a new version to PyPI, simply create a new release from the master branch with the new version number you intend to use. Travis will use the release name to update the `setup.py` file and deploy the new version automatically.
